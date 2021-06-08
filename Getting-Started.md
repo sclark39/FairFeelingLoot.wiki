@@ -1,0 +1,3 @@
+Make a new Loot Table Definition
+Add a Loot Table Component
+Call...
